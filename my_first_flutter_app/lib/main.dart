@@ -13,7 +13,7 @@ class BookList extends StatefulWidget {
 class _BookListState extends State<BookList> {
   List books = [];
 
-  static const String baseUrl = "http://192.168.100.27/book_api";
+  static const String baseUrl = "http://localhost/book_api";
 
   final titleController = TextEditingController();
   final authorController = TextEditingController();
